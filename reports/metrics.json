@@ -1,0 +1,27 @@
+{
+  "data_source": "real",
+  "n_hours": 145056,
+  "test_days": 90,
+  "cv_mae": {
+    "Régression Ridge": 1871.4107046432975,
+    "Gradient Boosting": 1758.283693077569
+  },
+  "best_model": "Gradient Boosting",
+  "test": {
+    "Référence naïve (même heure, semaine précédente)": {
+      "MAE": 4186.707407407407,
+      "RMSE": 5742.088446691641,
+      "MAPE_%": 12.082287031158685
+    },
+    "Régression Ridge": {
+      "MAE": 2512.588374315354,
+      "RMSE": 3338.873893905768,
+      "MAPE_%": 7.58795124874563
+    },
+    "Gradient Boosting": {
+      "MAE": 2374.215022427586,
+      "RMSE": 3150.332220557896,
+      "MAPE_%": 7.152689928516594
+    }
+  }
+}

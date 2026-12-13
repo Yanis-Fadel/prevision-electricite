@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# Les données brutes ne sont pas versionnées (licence + taille) : voir data/README.md
+data/*.csv
