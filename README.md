@@ -1,5 +1,7 @@
 # ⚡ Prévision de la consommation électrique (J+1)
 
+[![Tests](https://github.com/Yanis-Fadel/prevision-electricite/actions/workflows/ci.yml/badge.svg)](https://github.com/Yanis-Fadel/prevision-electricite/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.13-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-app-red) ![Licence](https://img.shields.io/badge/licence-MIT-green)
+
 Modèle qui prévoit, **heure par heure, la consommation électrique du lendemain**, avec un tableau de bord
 web (Streamlit) qui affiche la prévision, la performance du modèle et accepte vos propres données.
 
@@ -78,6 +80,10 @@ probabilistes (intervalles de prévision par régression quantile).
 ## Technologies
 
 Python · pandas · NumPy · scikit-learn · matplotlib · Streamlit · pytest · GitHub Actions
+
+## Auteur
+
+**Yanis Fadel** · [GitHub](https://github.com/Yanis-Fadel)
 
 ## Licence
 
