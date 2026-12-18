@@ -56,7 +56,7 @@ prévue est l'amélioration la plus prometteuse.
 ## Installation et utilisation
 
 ```bash
-git clone https://github.com/<votre-pseudo>/prevision-electricite.git
+git clone https://github.com/Yanis-Fadel/prevision-electricite.git
 cd prevision-electricite
 python -m venv .venv && source .venv/bin/activate     # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
